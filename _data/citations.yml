@@ -1,14 +1,10 @@
 metadata:
-  last_updated: '2026-11-16'
+  last_updated: '2026-11-30'
 papers:
   4kcn9z0AAAAJ:3fE2CSJIrl8C:
     citations: 1
     title: Long-read profiling of structural variants reveals mechanisms of chemo-resistance and prognostic heterogeneity in acute lymphoblastic leukemia
     year: '2025'
-  4kcn9z0AAAAJ:5nxA0vEk-isC:
-    citations: 7
-    title: 'Graic: A simulator framework for autonomous racing'
-    year: '2021'
   4kcn9z0AAAAJ:8k81kl-MbHgC:
     citations: 2
     title: 'gghic: A versatile R package for exploring and visualizing 3D genome organization'
@@ -17,6 +13,10 @@ papers:
     citations: 8
     title: "Single-cell transcriptome analysis identifies ligand\u2013receptor pairs associated with BCP-ALL prognosis"
     year: '2021'
+  4kcn9z0AAAAJ:KlAtU1dfN6UC:
+    citations: 0
+    title: 'Next-Generation CAR-NK Cell Therapy for Leukemia: Engineering Strategies, Immune Microenvironment Barriers and Clinical Translation'
+    year: '2026'
   4kcn9z0AAAAJ:LkGwnXOMwfcC:
     citations: 21
     title: Transcription factor abnormalities in B-ALL leukemogenesis and treatment
@@ -38,7 +38,7 @@ papers:
     title: Primary assessment of the diversity of Omicron sublineages and the epidemiologic features of autumn/winter 2022 COVID-19 wave in Chinese mainland
     year: '2022'
   4kcn9z0AAAAJ:_FxGoFyzp5QC:
-    citations: 63
+    citations: 64
     title: A comprehensive benchmarking of differential splicing tools for RNA-seq analysis at the event level
     year: '2023'
   4kcn9z0AAAAJ:eQOLeE2rZwMC:
@@ -58,7 +58,7 @@ papers:
     title: "DNA crosslinking and recombination\u2010activating genes 1/2 (RAG1/2) are required for oncogenic splicing in acute lymphoblastic leukemia"
     year: '2021'
   4kcn9z0AAAAJ:ufrVoPGSRksC:
-    citations: 36
+    citations: 37
     title: Phase separation is required for PML nuclear body biogenesis and function
     year: '2023'
   4kcn9z0AAAAJ:zYLM7Y9cAGgC:
